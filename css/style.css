@@ -1,0 +1,590 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* common elenemts */
+body {
+    color: #222;
+    line-height: 1.5;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* common class */
+.container {
+    max-width: 1232px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col {
+    padding: 0 15px;
+}
+
+.col-50 {
+    width: 50%;
+}
+
+.col-33 {
+    width: 33.33%;
+}
+
+.col-25 {
+    width: 25%;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 0;
+}
+
+.navlogo img {
+    width: 85px;
+    height: 75px;
+}
+
+.navitems {
+    display: flex;
+    font-size: 16px;
+}
+
+/* --- Hide the checkbox --- */
+#menu-toggle {
+    display: none;
+}
+
+/* --- Hamburger icon --- */
+.menu-icon {
+    display: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.navitems a {
+    padding: 35px 0;
+    color: #000;
+    margin-right: 26px;
+    transition: 0.2s;
+}
+
+.navitems a:hover {
+    color: #012E58;
+    border-bottom: 2px solid #012E58;
+}
+
+.navbuttons {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.navbuttons a {
+    margin-right: 20px;
+    padding: 9px 20px;
+    color: #fff;
+    background-color: #012E58;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.navbuttons a:hover {
+    background-color: #fff;
+    color: #012E58;
+    border: 1px solid #012E58;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    height: 649px;
+    background-image: url('../images/hero.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 50px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    color: #666;
+    margin: 20px 0;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.search-box input[type="text"],
+.search-box select {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 220px;
+}
+
+input[type="submit"] {
+    font-size: 20px;
+    background-color: #012E58;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 18px 17px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Upload Section */
+
+.upload-section {
+    display: flex;
+    align-items: center;
+    height: 200px;
+    background-image: url('../images/u1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.upload-section h2 {
+    color: #012E58;
+    margin-bottom: 24px;
+}
+
+.upload-section input [type="file"] {
+    max-width: 700px;
+    width: 100%;
+    max-height: 60px;
+    height: 100%;
+    background-color: white;
+    padding: 16px 18px;
+    border-radius: 5px;
+}
+
+.upload-section input [type="submit"] {
+    background-color: #012E58;
+    color: white;
+    padding: 16px 18px;
+    margin-left: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Companies */
+.companies h2 {
+    text-align: center;
+    font-size: 30px;
+    padding: 90px 20px;
+}
+
+.company-logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    justify-content: center;
+}
+
+.company-logos img {
+    max-width: 200px;
+    width: 100%;
+}
+
+/* Top Jobs */
+.top-jobs h2 {
+    font-size: 30px;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.job-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.job-tags span {
+    background-color: #f1f3f5;
+    color: #012E58;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.job-tags span:last-child {
+    background-color: #012E58;
+    color: white;
+}
+
+/* Services */
+.services h2 {
+    font-size: 30px;
+    margin: 100px 0 50px;
+    text-align: center;
+}
+
+.services p {
+    font-size: 20px;
+    text-align: end;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(378px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.services .service-card {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 126px;
+}
+
+.service-card img {
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.service-card p {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    padding: 40px 60px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-links h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    display: block;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-top: 6px;
+}
+
+.download-app {
+    max-width: 388px;
+    width: 100%;
+    max-height: 340px;
+    height: 100%;
+    color: #000;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 30px 45px 20px;
+    border: 1px solid black;
+}
+
+.download-app h2 {
+    font-size: 24px;
+}
+
+.download-app img {
+    max-width: 240px;
+    width: 100%;
+    max-height: 200px;
+    height: 100%;
+    display: block;
+    padding-bottom: 30px;
+}
+
+.socials {
+    text-align: left;
+    margin-bottom: 15px;
+}
+.socials h3{
+    font-size: 20px;
+}
+.socials a {
+    color: #000;
+    margin: 0 8px;
+    font-size: 1.2rem;
+}
+
+footer p {
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+footer .copyright {
+    text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .navitems,
+    .navbuttons {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        display: none;
+        text-align: center;
+    }
+
+    #menu-toggle:checked+.menu-icon+.navitems,
+    #menu-toggle:checked+.menu-icon+.navitems+.navbuttons {
+        display: block;
+    }
+
+    .navitems a {
+        padding: 5px 0;
+        color: #000;
+    }
+
+    .navbuttons a {
+        padding: 5px 20px;
+        color: #fff;
+        background-color: #012E58;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .search-box input[type="text"],
+    .search-box select {
+        padding: 5px;
+    }
+
+    input[type="submit"] {
+        font-size: 10px;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+    .upload-section {
+        padding: 20px 0;
+    }
+
+    .upload-section h2 {
+        margin-bottom: 12px;
+    }
+
+    .upload-section input [type="file"] {
+        padding: 8px 10px;
+    }
+
+    .upload-section input [type="submit"] {
+        padding: 8px 10px;
+        margin-left: 20px;
+    }
+
+    .companies h2 {
+        font-size: 18px;
+        padding: 50px 10px;
+    }
+
+    .company-logos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .company-logos img {
+        max-width: 100px;
+        width: 100%;
+    }
+
+
+
+    .top-jobs h2 {
+        font-size: 18px;
+        padding: 30px 10px;
+        text-align: center;
+    }
+
+    .job-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .job-tags span {
+        padding: 4px 10px;
+        font-size: 13px;
+    }
+
+    .services h2 {
+        font-size: 18px;
+        margin: 50px 0 20px;
+        text-align: center;
+    }
+
+    .services p {
+        font-size: 13px;
+        text-align: end;
+    }
+
+    .service-grid {
+        justify-content: center;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .services .service-card {
+        margin-bottom: 60px;
+    }
+
+    .service-card h3 {
+        text-align: center;
+        font-size: 14px;
+        padding-bottom: 10px;
+    }
+
+    .service-card p {
+        text-align: center;
+        font-size: 12px;
+    }
+
+
+
+
+
+
+    footer {
+        padding: 20px 30px;
+    }
+
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+
+    .footer-links h3 {
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+
+    .footer-links a {
+        display: block;
+        font-size: 0.6rem;
+        margin-top: 6px;
+    }
+
+    .download-app {
+        display: flex;flex-wrap: wrap;
+        justify-content: center;
+        max-width: 190px;
+        width: 100%;
+        max-height: 150px;
+        height: 100%;
+        padding: 10px 20px 10px;
+    }
+
+    .download-app h2 {
+        font-size: 9px;
+    }
+
+    .download-app img {
+        max-width: 70px;
+        width: 100%;
+        max-height: 80px;
+        height: 100%;
+        display: block;
+        padding-bottom: 15px;
+    }
+
+    .socials {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+.socials h3{
+    font-size: 14px;
+}
+    .socials a {
+        color: #000;
+        margin: 0 8px;
+        font-size: 0.5rem;
+    }
+
+    footer p {
+        text-align: center;
+        color: #666;
+        font-size: 0.6rem;
+    }
+footer .copyright {
+    text-align: center;
+}
+
+
+
+
+
+
+}
